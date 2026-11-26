@@ -1,0 +1,31 @@
+{
+  "kpis": {
+    "customers": 5851.0,
+    "orders": 36471.0,
+    "revenue": 16679656.57,
+    "avg_order_value": 457.34,
+    "revenue_per_customer": 2850.74,
+    "orders_per_customer": 6.23
+  },
+  "guest_revenue": 2574124.18,
+  "guest_rows": 226637,
+  "total_revenue": 19253780.75,
+  "concentration": {
+    "top_1pct_share": 0.31251200635481663,
+    "top_10pct_share": 0.6321373947809046,
+    "top_20pct_share": 0.7673267915491618
+  },
+  "customers": 5851,
+  "one_time_customers": 1621,
+  "one_time_share": 0.27704665869082207,
+  "winback_customers": 829,
+  "winback_value": 1494906.42,
+  "retention_avg": {
+    "1": 0.20555831195783095,
+    "3": 0.21065543170948064,
+    "6": 0.1734454756174262,
+    "12": 0.1791636566239456
+  },
+  "retention_cohorts": "2010-01 to 2011-11",
+  "uk_revenue_share": 0.8341338804915213
+}
